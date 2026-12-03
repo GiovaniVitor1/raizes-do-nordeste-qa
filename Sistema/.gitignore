@@ -1,0 +1,25 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+
+# Credenciais
+.env
+.streamlit/secrets.toml
+
+# Configurações locais
+.vscode/
